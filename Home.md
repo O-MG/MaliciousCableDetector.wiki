@@ -29,9 +29,9 @@ LED activity indicates that there are active components inside the cable. Some l
 
 The Detector is extremely sensitive and works best on clean power sources that are usually found on laptop/desktop USB power sources. USB power sources from battery packs, wall adapters, car chargers, etc tend to be "dirty". They will usually work fine, but can cause sensitivity problems. 
 
-### Support & Contributing to the Project: 
+### Support: 
 
-If you have questions or would like to contribute to the project, please use this [Slack Invite](https://join.slack.com/t/o-mg/shared_invite/enQtODkzMTM5NzE1ODE0LTY1ZTNhOWRjNGFlNWQ1MmIxYzhhOTUzMzE2ODQwMGNhMDEzMjJjNzQ0MDYyZTQ5YTE5YzM3YTE2NjQ0NGViOWQ) and join the #omg-detector-support channel. 
+If you need warranty support, please use [this Slack Invite](https://join.slack.com/t/o-mg/shared_invite/enQtODkzMTM5NzE1ODE0LTY1ZTNhOWRjNGFlNWQ1MmIxYzhhOTUzMzE2ODQwMGNhMDEzMjJjNzQ0MDYyZTQ5YTE5YzM3YTE2NjQ0NGViOWQ) and join the #omg-detector-support channel for assistance. 
 
 
 
