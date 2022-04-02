@@ -31,7 +31,7 @@ The Detector is extremely sensitive and works best on clean power sources that a
 
 ### Support: 
 
-If you need warranty support, please use [this Slack Invite](https://join.slack.com/t/o-mg/shared_invite/zt-14ut3sw8h-KYUVQdYJwKJ2d8RNmUVYuw) and join the #omg-detector-support channel for assistance. 
+If you need warranty support, please use [this Discord Invite](https://hak5.org/discord) and join the #omg-support channel for assistance. 
 
 
 
