@@ -25,7 +25,7 @@ All data is blocked by the Detector. A hardware modification is required to remo
 
 ### LED Indicator Notes: 
 
-LED activity indicates that there are active components inside the cable. Some legitimate cables have active components inside the cable, such as the MFi chips inside of Apple cables. The Detector has some software filtering to prevent these cables from creating false positives. If you would like to alter these filters, please see the Advanced Usage section.
+LED activity indicates that there are active components inside the cable. Some legitimate cables have active components inside the cable, such as the MFi chips inside of Apple cables. The Detector has some software filtering to prevent these cables from creating false positives.
 
 The Detector is extremely sensitive and works best on clean power sources that are usually found on laptop/desktop USB power sources. USB power sources from battery packs, wall adapters, car chargers, etc tend to be "dirty". They will usually work fine, but can cause sensitivity problems. 
 
@@ -36,7 +36,7 @@ If you need warranty support, please use [this Discord Invite](https://hak5.org/
 
 
 # Advanced 
-<under construction, please join the slack channel if you want immediate info> 
+<under construction, please join discord if you want immediate info> 
 ### Hardware Mods: 
 
 Toggle the Data Blocker or Passthrough functionality. 
