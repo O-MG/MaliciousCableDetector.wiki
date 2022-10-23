@@ -19,7 +19,7 @@ The Detector analyzes cable behavior 200,000 times per second. And with mod-frie
 
 Charging is designed for 500-900mA.
 
-All data is blocked by the Detector. A hardware modification is required to remove this (See Advanced Usage). The microcontroller does not have the physical connectivity required to communicate on the USB lines, even with firmware modification. 
+All data is blocked by the Detector. The microcontroller does not have the physical connectivity required to communicate on the USB lines, even with firmware modification. 
 
 
 
