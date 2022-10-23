@@ -3,7 +3,7 @@ The following docs are for the Malicious Cable Detector by O.MG, which [can be p
 
 The Malicious Cable Detector by O.MG allows you to detect malicious cables and also block data while charging. It is easy to use: plug just the cable into the detector, then the detector into your computer's USB port. LED activity indicates signs of life!
 
-The Detector analyzes cable behavior 200,000 times per second. And with mod-friendly firmware and hardware, you can extend the functionality. Using Arduino IDE and the 6 pin AVR ISP header, you can use standard inexpensive programmers to mod your firmware. The solder jumpers allow you to enable serial output, and to select between data blocking or data passthrough.
+The Detector analyzes cable behavior 200,000 times per second. And with mod-friendly hardware, you can use the 6 pin ISP header to create your own firmware. The solder jumpers allow you to enable debug output, and to select between data blocking or data passthrough.
 
 
 
@@ -33,20 +33,3 @@ The Detector is extremely sensitive and works best on clean power sources that a
 
 If you need warranty support, please use [this Discord Invite](https://hak5.org/discord) and join the #omg-support channel for assistance. 
 
-
-
-# Advanced 
-<under construction, please join discord if you want immediate info> 
-### Hardware Mods: 
-
-Toggle the Data Blocker or Passthrough functionality. 
-
-Serial output
-
-### Firmware Mods: 
-
-Filters
-
-Detection Patterns
-
-Latching, etc.
