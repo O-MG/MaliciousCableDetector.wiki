@@ -27,7 +27,7 @@ All data is blocked by the Detector. The microcontroller does not have the physi
 
 LED activity indicates that there are active components inside the cable. Some legitimate cables have active components inside the cable, such as the MFi chips inside of Apple cables. The Detector has some software filtering to prevent these cables from creating false positives.
 
-The Detector is extremely sensitive and works best on clean power sources that are usually found on laptop/desktop USB power sources. USB power sources from battery packs, wall adapters, car chargers, etc tend to be "dirty". They will usually work fine, but can cause sensitivity problems. 
+The Detector is an extremely sensitive tool. Some wall chargers & battery power sources create noise that malicious cables can hide behind. To be safe, the Detector will show LED activity when excessive noise is present. If this happens, try using a different power source. 
 
 ### Support: 
 
