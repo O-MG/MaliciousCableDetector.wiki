@@ -14,6 +14,12 @@ The Detector analyzes cable behavior 200,000 times per second. And with mod-frie
 1. The LED will indicate signs of life inside the cable. Different malicious cables will have different LED signatures. 
 
 
+### LED Indicator Notes: 
+
+LED activity indicates that there are active components inside the cable. Some legitimate cables have active components inside the cable, such as the MFi chips inside of Apple cables. The Detector has some software filtering to prevent these cables from creating false positives.
+
+The Detector is an extremely sensitive tool. Some wall chargers & battery power sources create noise that malicious cables can hide behind. To be safe, the Detector will show LED activity when excessive noise is present. If this happens, try using a different power source. 
+
 
 ### Charging & Data Blocker Notes: 
 
@@ -23,13 +29,6 @@ All data is blocked by the Detector.
 
 Further, the PCB is designed in a way that physically prevents the microcontroller from communicate to USB devices on either end, even with firmware modification. 
 
-
-
-### LED Indicator Notes: 
-
-LED activity indicates that there are active components inside the cable. Some legitimate cables have active components inside the cable, such as the MFi chips inside of Apple cables. The Detector has some software filtering to prevent these cables from creating false positives.
-
-The Detector is an extremely sensitive tool. Some wall chargers & battery power sources create noise that malicious cables can hide behind. To be safe, the Detector will show LED activity when excessive noise is present. If this happens, try using a different power source. 
 
 ### Support: 
 
