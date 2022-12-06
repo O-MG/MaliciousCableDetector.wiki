@@ -1,7 +1,9 @@
 # Intro
 The following docs are for the Malicious Cable Detector by O.MG, which [can be purchased here](https://o.mg.lol/) and the [intro video can be found here](https://www.youtube.com/watch?v=ACII7ijwdkk). 
 
-The Malicious Cable Detector by O.MG allows you to detect malicious cables and also block data while charging. It is easy to use: plug just the cable into the detector, then the detector into your computer's USB port. LED activity indicates signs of life!
+The Malicious Cable Detector allows you to detect all known malicious USB cables, even the extremely stealthy [O.MG Cables](https://shop.hak5.org/collections/mischief-gadgets/products/omg-cable)! Additionally, the Detector functions as a USB data blocker for safe charging.
+
+It is easy to use: plug just the cable into the Detector, then plug the Detector into your computer's USB port. LED activity indicates signs of life! 
 
 The Detector analyzes cable behavior 200,000 times per second. And with mod-friendly hardware, you can use the 6 pin ISP header to create your own firmware. The solder jumpers allow you to enable debug output, and to select between data blocking or data passthrough.
 
@@ -29,6 +31,9 @@ All data is blocked by the Detector.
 
 Further, the PCB is designed in a way that physically prevents the microcontroller from communicate to USB devices on either end, even with firmware modification. 
 
+### Misc
+
+The 6 pin header on the PCB is a standard 6 pin ISP interface. The button on the Detector does not have a primary function with the factory firmware, and is intended for future expansion needs.  
 
 ### Support: 
 
