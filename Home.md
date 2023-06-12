@@ -5,7 +5,7 @@ The Malicious Cable Detector allows you to detect all known malicious USB cables
 
 It is easy to use: plug just the cable into the Detector, then plug the Detector into your computer's USB port. LED activity indicates signs of life! 
 
-The Detector analyzes cable behavior 200,000 times per second. And with mod-friendly hardware, you can use the 6 pin ISP header to create your own firmware. The solder jumpers allow you to enable debug output, and to select between data blocking or data passthrough.
+The Detector analyzes cable behavior 200,000 times per second via side channel power analysis. This means that even the stealthy O.MG Cable that hides on the data lines will still be seen. And with mod-friendly hardware, you can use the 6 pin ISP header to create your own firmware. The solder jumpers allow you to enable debug output, and to select between data blocking or data passthrough.
 
 
 
