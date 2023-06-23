@@ -13,7 +13,7 @@ The Detector analyzes cable behavior 200,000 times per second via side channel p
 1. Plug a cable into the Malicious Cable Detector (just the cable!)
 1. Plug the detector into a computer. 
 1. There will be an initial LED pulse to indicate successful power on
-1. The LED will indicate signs of life inside the cable. Different malicious cables will have different LED signatures. 
+1. After power on is complete, the LED will indicate if it sees signs of life inside the cable. Different malicious cables will have different LED signatures. 
 
 
 ### LED Indicator Notes: 
