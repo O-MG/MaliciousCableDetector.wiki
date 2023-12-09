@@ -28,7 +28,7 @@ So you have encountered a cable that might be malicious. Now what? Well, that de
 
 # Charging & Data Blocker Notes: 
 
-Charging is designed for 500-900mA.
+Charging is designed for 500-900mA, and LED indicator will turn on during charging. 
 
 All data is blocked by the Detector. 
 
