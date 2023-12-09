@@ -24,7 +24,7 @@ The Detector is an extremely sensitive tool. Some wall chargers & battery power 
 
 
 # Potentially Malicious Cables
-So you have encountered a cable that might be malicious. Now what? Well, that depends. The Detector is meant to be a low cost portable first line of defense. It tells you when a cable is not behaving like a normal cable. The Detector is NOT a replacement for a proper lab and forensic analysis. This is the path you will want to take if your goal is to learn specifics about what is inside the cable, what certain components are capable of, etc. 
+So you have encountered a cable that might be malicious. Now what? Well, that depends. The Detector is meant to be a low cost, portable, first line of defense. It tells you when a cable is not behaving like a normal cable. The Detector is NOT a replacement for a proper lab and forensic analysis. This is the path you will want to take if your goal is to learn specifics about what is inside the cable, what certain components are capable of, etc. 
 
 # Charging & Data Blocker Notes: 
 
