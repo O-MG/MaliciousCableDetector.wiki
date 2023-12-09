@@ -16,14 +16,14 @@ The Detector analyzes cable behavior 200,000 times per second via side channel p
 1. After power on is complete, the LED will indicate if it sees signs of life inside the cable. Different malicious cables will have different LED signatures. 
 
 
-### LED Indicator Notes: 
+# LED Indicator Notes: 
 
 LED activity indicates that there are active components inside the cable. Some legitimate cables have active components inside the cable, such as the MFi chips inside of Apple cables. The Detector has some software filtering to prevent these cables from creating false positives.
 
 The Detector is an extremely sensitive tool. Some wall chargers & battery power sources create noise that malicious cables can hide behind. To be safe, the Detector will show LED activity when excessive noise is present. If this happens, try using a different power source. 
 
 
-### Charging & Data Blocker Notes: 
+# Charging & Data Blocker Notes: 
 
 Charging is designed for 500-900mA.
 
@@ -31,11 +31,11 @@ All data is blocked by the Detector.
 
 Further, the PCB is designed in a way that physically prevents the microcontroller from communicate to USB devices on either end, even with firmware modification. 
 
-### Misc
+# Misc
 
 The 6 pin header on the PCB is a standard 6 pin ISP interface. The button on the Detector does not have a primary function with the factory firmware, and is intended for future expansion needs.  
 
-### Support: 
+# Support: 
 
 If you need warranty support, please use [this Discord Invite](https://hak5.org/discord) and join the #omg-support channel for assistance. 
 
