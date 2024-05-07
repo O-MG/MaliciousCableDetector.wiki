@@ -1,5 +1,5 @@
 # Intro
-The following docs are for the Malicious Cable Detector by O.MG, which [can be purchased here](https://o.mg.lol/) and the [intro video can be found here](https://www.youtube.com/watch?v=ACII7ijwdkk). 
+The following docs are for the Malicious Cable Detector by O.MG, which [can be purchased here](https://hak5.org/omg) and the [intro video can be found here](https://youtu.be/Jj3Vod2cjvI). 
 
 The Malicious Cable Detector allows you to detect all known malicious USB cables, even the extremely stealthy [O.MG Cables](https://shop.hak5.org/collections/mischief-gadgets/products/omg-cable)! Additionally, the Detector functions as a USB data blocker for safe charging.
 
@@ -10,6 +10,8 @@ The Detector analyzes cable behavior 200,000 times per second via side channel p
 
 
 # Basic Use
+
+See the [intro video](https://youtu.be/Jj3Vod2cjvI) for a quick explainer on how to use, and reference LED patterns for malicious cables. 
 1. Plug a cable into the Malicious Cable Detector (just the cable!)
 1. Plug the detector into a computer. 
 1. There will be an initial LED pulse to indicate successful power on
