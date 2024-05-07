@@ -5,7 +5,7 @@ The Malicious Cable Detector allows you to detect all known malicious USB cables
 
 It is easy to use: plug just the cable into the Detector, then plug the Detector into your computer's USB port. LED activity indicates signs of life! 
 
-The Detector analyzes cable behavior 200,000 times per second via side channel power analysis. This means that even the stealthy O.MG Cable that hides on the data lines will still be seen by the Malicious Cable Detector. And with mod-friendly hardware, you can use the 6 pin ISP header to create your own firmware. The solder jumpers allow you to enable debug output, and to select between data blocking or data passthrough.
+The Detector analyzes cable behavior 200,000 times per second via side channel power analysis. This means that even the stealthy O.MG Cable that hides on the data lines will still be seen by the Malicious Cable Detector. 
 
 
 
@@ -18,7 +18,7 @@ The Detector analyzes cable behavior 200,000 times per second via side channel p
 
 # LED Indicator Notes: 
 
-LED activity indicates that there are active components inside the cable. Some legitimate cables have active components inside the cable, such as the MFi chips inside of Apple cables. The Detector has some software filtering to prevent these cables from creating false positives.
+LED activity indicates that there are active components inside the cable. Some legitimate cables have active components inside the cable, such as the MFi chips inside of Apple cables. The Detector has some software filtering to prevent these cables from creating false positives. A typical malicious indication will be a sustained light, or rapidly blinking. 
 
 The Detector is an extremely sensitive tool. Some wall chargers & battery power sources create noise that malicious cables can hide behind. To be safe, the Detector will show LED activity when excessive noise is present. If this happens, try using a different power source. 
 
