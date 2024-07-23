@@ -32,9 +32,9 @@ So you have encountered a cable that might be malicious. Now what? Well, that de
 
 Charging is designed for 500-900mA, and LED indicator will turn on during charging. 
 
-All data is blocked by the Detector. 
+All data is always blocked by the Detector. 
 
-Further, the PCB is designed in a way that physically prevents the microcontroller from communicate to USB devices on either end, even with firmware modification. 
+Further, the PCB is designed in a way that physically prevents the microcontroller from communicating with USB devices on either end, even with firmware modification. 
 
 # Misc
 
