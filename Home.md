@@ -24,7 +24,7 @@ LED activity indicates that there are active components inside the cable. Some l
 
 The Detector is an extremely sensitive tool. Some wall chargers & battery power sources create noise that malicious cables can hide behind. To be safe, the Detector will show LED activity when excessive noise is present. If this happens, try using a different power source.
 
-The Malicious **Cable** Detector trusts that you are plugging in a standard USB cable with 2 ends. If you plug in a something else, the LED will likely turn on. Most of the components inside of random USB devices should NOT be hiding inside of a cable, so the Detector will correctly indicate on them.
+The Malicious **Cable** Detector trusts that you are plugging in a standard USB cable with 2 ends. If you plug in something else, the LED will likely turn on. Most of the components inside of random USB devices should NOT be hiding inside of a cable, so the Detector will correctly indicate on them.
 
 
 # Potentially Malicious Cables
