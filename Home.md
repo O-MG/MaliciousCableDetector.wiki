@@ -22,7 +22,9 @@ See the [intro video](https://youtu.be/Jj3Vod2cjvI) for a quick explainer on how
 
 LED activity indicates that there are active components inside the cable. Some legitimate cables have active components inside the cable, such as the MFi chips inside of Apple cables. The Detector has some software filtering to prevent these cables from creating false positives. A typical malicious indication will be a sustained light, or rapidly blinking. 
 
-The Detector is an extremely sensitive tool. Some wall chargers & battery power sources create noise that malicious cables can hide behind. To be safe, the Detector will show LED activity when excessive noise is present. If this happens, try using a different power source. 
+The Detector is an extremely sensitive tool. Some wall chargers & battery power sources create noise that malicious cables can hide behind. To be safe, the Detector will show LED activity when excessive noise is present. If this happens, try using a different power source.
+
+The Malicious Cable Detector trusts that you are plugging in a standard USB cable with 2 ends. If you plug in a something else, the LED will likely turn on. Most of the components inside of random USB devices should NOT be hiding inside of a cable, so the Detector will correctly indicate on them.
 
 
 # Potentially Malicious Cables
